@@ -7,10 +7,10 @@
 
 skinparam packagebordercolor #888
 
-!$pos_int = 48
-!$pos_frac = 5
+!$pos_int = 52
+!$pos_frac = 8
 !$part = 3
-!$chapter = 23
+!$chapter = 25
 
 legend $pos_int.$pos_frac% (Chapter $part/$chapter)
 
@@ -20,7 +20,7 @@ mainframe **characters** John Steinbeck //**East of Eden**//
 (Salinas Valley) as salinas <<location>>
 
 package Hamiltons {
-    :I: <<narrator>>
+    :I: <<narrator>> $male
     :Samuel: $male
     :Liza: $female
 
@@ -32,7 +32,7 @@ package Hamiltons {
 
     :Joseph (Joe): as Joe $male
 
-    :Una: $female
+    :Una: <<dead>> $female
     :Lizzie: $female
     :Dessie: $female
     :Olive: $female
@@ -54,6 +54,9 @@ package Hamiltons {
     I <-- Olive : mother
 
     $pet(Doxology)
+
+    :Mary: $female
+
 }
 
 Samuel <-- Doxology : horse
@@ -78,7 +81,7 @@ mrsTrask --> Adam : mother
 :Alice: $female
 
 
-:Charles: <<protagonist>> $male
+:Charles: $male
 
 Alice --> Charles : mother
 Alice --> Cyrus : 2<sup>nd</sup> wife
@@ -214,25 +217,51 @@ fayeAlice -- Fayes : girl
 :Alex: as cook $male
 cook - Fayes : cook
 
-:Oscar Trip: <<todo>> 
-:Georgia: <<todo>> 
+:Oscar Trip: as oscarTrip $male 
+Fayes -- oscarTrip : visitor
+ 
+:Georgia: $female
+Fayes -- Georgia : girl
 
-:Georgia: <<todo>> 
 
-:Aaron: <<todo>> 
-:Caleb: <<todo>>
+:Aaron: $male
+:Caleb: $male
 
-:Anderson: <<todo>> 
+Cathy ---> Caleb : mother
+Cathy ---> Aaron : mother
 
-:Mary: <<todo>> 
+Caleb <-- Adam : fathter
+Aaron <-- Adam : father
 
-:Mathilde: <<todo>> 
+Caleb <-> Aaron : twins
 
-:William J. Martin, Mollie's husband : <<todo>> 
 
-:Mamie Dempsey: <<todo>> 
-:Ernest Steinbeck: <<todo>> 
 
-:Deila: <<todo>> 
+
+:Anderson: $male
+
+Una <-- Anderson : husband
+
+
+I <-- Mary : sister
+
+:Mathilde: $female
+
+Olive <--- Mathilde : Danish girl
+
+:William J. Martin: as william $male
+william -> Mollie : husband
+
+
+:Mamie Dempsey: as mamieDempsey $female
+mamieDempsey ---> George : his pretty
+
+:Ernest Steinbeck: as ernest $male
+Olive <--- ernest : husband
+
+
+:Deila: $female
+
+Deila ---> Will : his
 
 @enduml
