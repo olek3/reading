@@ -7,8 +7,8 @@
 
 skinparam packagebordercolor #888
 
-!$pos_int = 52
-!$pos_frac = 8
+!$pos_int = 53
+!$pos_frac = 2
 !$part = 3
 !$chapter = 25
 
@@ -61,7 +61,7 @@ package Hamiltons {
 
 Samuel <-- Doxology : horse
 
-salinas <-- Hamiltons : came about 1870
+salinas <---- Hamiltons : came about 1870
 
 I <- Samuel : grandfather
 
@@ -172,7 +172,7 @@ jennie <-> belle : sisters
 Olive <--- Martin : neighbour
 
 :Lee a. k. a. Ching Chong: as Lee $male 
-Lee --> Adam : cook
+Lee -> Adam : cook
 
 :Horace Quinn: as Horace $male
 :Julius Euskadi: as Julius $male 
@@ -202,11 +202,13 @@ Nigger --> Faye : competitor
 :Cotton Eye:  as blind $male
 Fayes - blind : piano player
 
-:Clarence Monteith: <<mentioned>> <<dead>> $male
+:Clarence Monteith: as monteith <<mentioned>> <<dead>> $male
 :Grace:  $female
 Grace -- Fayes : girl
 :Dr. Wilde: as drWilde  $male
 Faye <-- drWilde : doctor
+monteith . drWilde
+
 
 :Ethel: $female
 Ethel -- Fayes : girl
@@ -264,6 +266,13 @@ Olive <--- ernest : husband
 
 Deila ---> Will : his
 
-:Mr. Lapierre: <<todo>> 
+:Mr. Lapierre: as lapierre $male
+
+(Abbot House bar) as bar
+
+bar -- lapierre : behind the bar
+
+Adam --- bar : turned into
+
 
 @enduml
