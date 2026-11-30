@@ -7,8 +7,8 @@
 
 skinparam packagebordercolor #888
 
-!$pos_int = 53
-!$pos_frac = 2
+!$pos_int = 54
+!$pos_frac = 1
 !$part = 3
 !$chapter = 25
 
@@ -118,7 +118,7 @@ falls -- mrsMay : boarding house
 
 :Bill Ames: as billAmes <<dead>> $male
 
-billAmes --> Cathy : father
+billAmes -> Cathy : father
 
 :Dr. Williams: as drWilliams $male
 drWilliams --> billAmes : family doctor
@@ -188,10 +188,10 @@ Julius <-- Horace : deputized
 
 :Kate Albey: as Kate <<alias>> $female
 Kate <.. Cathy
-(Faye's place) as Fayes <<institution>>
+(Kate's place, ex Faye's) as Fayes <<institution>>
 Fayes <-- Kate : came to
 
-Faye -- Fayes : owner
+Faye -- Fayes $ex owner
 
 :Jenny:  $female
 Jenny --> Faye : competitor
@@ -274,5 +274,9 @@ bar -- lapierre : behind the bar
 
 Adam --- bar : turned into
 
+:Eva: $female
+
+Fayes -- Eva : girl
+Eva --> Adam : met at Kate's
 
 @enduml
