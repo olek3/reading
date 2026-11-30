@@ -7,8 +7,8 @@
 
 skinparam packagebordercolor #888
 
-!$pos_int = 54
-!$pos_frac = 1
+!$pos_int = 55
+!$pos_frac = 7
 !$part = 3
 !$chapter = 25
 
@@ -278,5 +278,9 @@ Adam --- bar : turned into
 
 Fayes -- Eva : girl
 Eva --> Adam : met at Kate's
+
+:Ralph: $male
+
+Ralph -- Fayes : house pimp
 
 @enduml
