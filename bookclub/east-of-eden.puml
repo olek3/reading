@@ -7,10 +7,10 @@
 
 skinparam packagebordercolor #888
 
-!$pos_int = 55
-!$pos_frac = 7
+!$pos_int = 60
+!$pos_frac = 2
 !$part = 3
-!$chapter = 25
+!$chapter = 27
 
 legend $pos_int.$pos_frac% (Chapter $part/$chapter)
 
@@ -229,13 +229,15 @@ Fayes -- Georgia : girl
 :Aaron: $male
 :Caleb: $male
 
-Cathy ---> Caleb : mother
-Cathy ---> Aaron : mother
+(twins) <<group>>
 
-Caleb <-- Adam : fathter
-Aaron <-- Adam : father
+twins -- Caleb
+twins -- Aaron
 
-Caleb <-> Aaron : twins
+Cathy ---> twins : mother
+
+twins <-- Adam : fathter
+
 
 
 
@@ -282,5 +284,18 @@ Eva --> Adam : met at Kate's
 :Ralph: $male
 
 Ralph -- Fayes : house pimp
+
+:Mr Bacon: as mrBacon $male
+:Mrs Bacon: as mrsBacon $female
+
+:Abra: $female
+
+
+Abra --> twins : visited
+mrBacon --> Abra : fater
+mrsBacon --> Abra : mother
+
+:Ms Gulp: as msGulp $female
+msGulp -> twins : teacher
 
 @enduml
