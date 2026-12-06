@@ -7,8 +7,8 @@
 
 skinparam packagebordercolor #888
 
-!$pos_int = 64
-!$pos_frac = 7
+!$pos_int = 65
+!$pos_frac = 4
 !$part = 3
 !$chapter = 31
 
@@ -303,5 +303,7 @@ msGulp -> twins : teacher
 mechanic  --> Will : mechanic 
 
 :Finn: <<todo>> 
+
+:Catrina: <<todo>> 
 
 @enduml
