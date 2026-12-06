@@ -7,10 +7,10 @@
 
 skinparam packagebordercolor #888
 
-!$pos_int = 65
-!$pos_frac = 6
+!$pos_int = 66
+!$pos_frac = 0
 !$part = 3
-!$chapter = 31
+!$chapter = 32
 
 legend $pos_int.$pos_frac% (Chapter $part/$chapter)
 
@@ -20,7 +20,7 @@ mainframe **characters** John Steinbeck //**East of Eden**//
 (Salinas Valley) as salinas <<location>>
 
 package Hamiltons {
-    :I: <<narrator>> $male
+    :John: as I <<narrator>> $male
     :Samuel: $male
     :Liza: $female
 
@@ -56,6 +56,9 @@ package Hamiltons {
     $pet(Doxology)
 
     :Mary: $female
+
+    $pet(Polly)
+
 
 }
 
@@ -300,12 +303,25 @@ msGulp -> twins : teacher
 
 :Joe: as mechanic $male 
 
-mechanic  --> Will : mechanic 
+mechanic  ---> Will : mechanic
 
-:Finn: <<todo>> 
+:Finn: $male
 
-:Catrina: <<todo>> 
+Finn -- Fayes : new pimp
 
-:Polly: <<todo>> 
+:Catrina: $female
+Olive <--- Catrina :new girl
+
+Liza <-- Polly : parrot
+
+(Salinas city) as city <<location>>
+
+salinas -- city
+
+:Clarence Morrison: as morrison $male
+
+city -- morrison : dry goods store
+:Agnes Morrison: as agnes $female
+morrison <-- agnes : wife
 
 @enduml
