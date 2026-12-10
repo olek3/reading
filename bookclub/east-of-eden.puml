@@ -7,10 +7,10 @@
 
 skinparam packagebordercolor #888
 
-!$pos_int = 66
-!$pos_frac = 0
+!$pos_int = 68
+!$pos_frac = 9
 !$part = 3
-!$chapter = 32
+!$chapter = 33
 
 legend $pos_int.$pos_frac% (Chapter $part/$chapter)
 
@@ -323,5 +323,8 @@ salinas -- city
 city -- morrison : dry goods store
 :Agnes Morrison: as agnes $female
 morrison <-- agnes : wife
+
+:Red Duncan: <<todo>> 
+'Red Duncan - with a phone
 
 @enduml
