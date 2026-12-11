@@ -7,10 +7,10 @@
 
 skinparam packagebordercolor #888
 
-!$pos_int = 68
-!$pos_frac = 9
-!$part = 3
-!$chapter = 33
+!$pos_int = 74
+!$pos_frac = 5
+!$part = 4
+!$chapter = 38
 
 legend $pos_int.$pos_frac% (Chapter $part/$chapter)
 
@@ -326,5 +326,8 @@ morrison <-- agnes : wife
 
 :Red Duncan: <<todo>> 
 'Red Duncan - with a phone
+
+:Heiserman: <<todo>> 
+' chief
 
 @enduml
