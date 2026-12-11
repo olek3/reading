@@ -7,10 +7,10 @@
 
 skinparam packagebordercolor #888
 
-!$pos_int = 80
-!$pos_frac = 5
+!$pos_int = 81
+!$pos_frac = 1
 !$part = 4
-!$chapter = 41
+!$chapter = 43
 
 legend $pos_int.$pos_frac% (Chapter $part/$chapter)
 
@@ -338,5 +338,7 @@ morrison <-- agnes : wife
 :Dr. Rosen: <<todo>> 
 
 :Rantani: <<todo>> 
+
+:Kilkenny: <<todo>> 
 
 @enduml
