@@ -8,7 +8,7 @@ skinparam backgroundcolor #191a1c
 skinparam packagebordercolor #888
 
 !$pos_int = 40
-!$pos_frac = 0
+!$pos_frac = 2
 !$part = three
 
 legend $pos_int.$pos_frac% (Part $part)
@@ -65,5 +65,9 @@ barn -- Rick : used to go with Josie
 McBain - barn : owner
 
 Sal --> Josie : sister
+
+:Dr Ryan: as drRyan $male
+
+Josie <-- drRyan : doctor
 
 @enduml
