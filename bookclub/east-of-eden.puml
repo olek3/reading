@@ -1,0 +1,346 @@
+@startuml
+
+!$stylePath = "https://raw.githubusercontent.com/olek3/plantuml-includes/refs/heads/main/iuml"
+!include $stylePath/reading.iuml
+
+'skinparam backgroundcolor #191a1c
+
+skinparam packagebordercolor #888
+
+!$pos_int = 83
+!$pos_frac = 9
+!$part = 4
+!$chapter = 45
+
+legend $pos_int.$pos_frac% (Chapter $part/$chapter)
+
+mainframe **characters** John Steinbeck //**East of Eden**//
+
+
+(Salinas Valley) as salinas <<location>>
+
+package Hamiltons {
+    :John: as I <<narrator>> $male
+    :Samuel: $male
+    :Liza: $female
+
+    :George: $male
+    :Will: $male
+    :Tom: $male
+
+    :Mollie: $female
+
+    :Joseph (Joe): as Joe $male
+
+    :Una: <<dead>> $female
+    :Lizzie: $female
+    :Dessie: $female
+    :Olive: $female
+
+    George <-- Samuel : father
+    Will <-- Samuel : father
+    Tom --> Samuel : third son
+
+    Samuel <- Mollie : daughter
+
+    Samuel <--- Joe : fourth son
+
+    Lizzie ---> Samuel : daughter
+    Dessie ---> Samuel : daughter
+
+    Samuel <--- Una : daughter
+    Samuel <-- Olive : daughter
+
+    I <-- Olive : mother
+
+    $pet(Doxology)
+
+    :Mary: $female
+
+    $pet(Polly)
+
+
+}
+
+Samuel <-- Doxology : horse
+
+salinas <---- Hamiltons : came about 1870
+
+I <- Samuel : grandfather
+
+
+Samuel <-- Liza : wife
+
+:Adam Trask: as Adam <<protagonist>> $male
+:Cyrus: $male
+
+Cyrus --> Adam : father
+
+' жена Сайруса 
+:Mrs. Trask: as mrsTrask <<unnamed>><<dead>> $female
+
+mrsTrask --> Adam : mother
+
+:Alice: $female
+
+
+:Charles: $male
+
+Alice --> Charles : mother
+Alice --> Cyrus : 2<sup>nd</sup> wife
+
+Charles --> Adam : brother
+
+mrsTrask --> Cyrus : 1<sup>st</sup> wife
+
+(Thornes) <<group>>
+(Delmars) <<group>>
+
+salinas -- Thornes
+salinas -- Delmars
+
+:Mr Hallam: as innkeeper $male
+
+innkeeper -- salinas : the innkeeper
+
+:Mr. Edwards: as Edwards $male
+
+Edwards --> innkeeper : whoremaster
+
+(Niagara Falls) as falls <<location>>
+
+Adam -- falls : visited on way home
+
+:"Cat": as cat $male
+:Mrs May: as mrsMay $female 
+
+falls -- cat : bartender
+falls -- mrsMay : boarding house
+
+:Cathy Ames: as Cathy $female
+
+:Bill Ames: as billAmes <<dead>> $male
+
+billAmes -> Cathy : father
+
+:Dr. Williams: as drWilliams $male
+drWilliams --> billAmes : family doctor
+
+:James Grew: as Grew <<dead>> $male
+Grew --> Cathy  : latin teacher
+
+:Joel Robinson: as Robinson $male
+
+Robinson --> billAmes : foreman
+
+:Catherine Amesbury: as Cathy2 <<alias>> $female
+Cathy ..> Cathy2
+Cathy2 <.. Edwards : almost killed
+
+:Mrs Edwards: as mrsEdwards $female
+
+Edwards <- mrsEdwards : wife
+
+Cathy ----> Adam : married
+
+:Alex Platt: as Platt $male
+
+Platt ...> Edwards  : found things
+
+:Dr. Tilson: as drTilson $male
+
+drTilson --> Cathy : found pregnant
+
+:Mrs. Bordoni: as mrsBordoni  $female
+
+mrsBordoni -- salinas
+
+Adam --> mrsBordoni : buying farm from
+
+:Louis Lippo: as Lippo  $male
+
+Adam <--Lippo : drove to Hamiltons
+
+Lippo -- salinas
+
+:Jennie Williams: as jennie $female
+:Belle Williams: as belle $female
+
+jennie <--- Tom : asked
+belle <--- Tom : asked
+
+jennie <-> belle : sisters
+
+:Martin Hopps: as Martin <<dead>> $male
+Olive <--- Martin : neighbour
+
+:Lee a. k. a. Ching Chong: as Lee $male 
+Lee -> Adam : cook
+
+:Horace Quinn: as Horace $male
+:Julius Euskadi: as Julius $male 
+:Rabbit Holman: as Rabbit $male
+
+Adam <-- Rabbit : worked for
+
+salinas - Horace : deputy sheriff
+Julius <-- Horace : deputized
+
+:Faye: $female  
+
+
+:Kate Albey: as Kate <<alias>> $female
+Kate <.. Cathy
+(Kate's place, ex Faye's) as Fayes <<institution>>
+Fayes <-- Kate : came to
+
+Faye -- Fayes $ex owner
+
+:Jenny:  $female
+Jenny --> Faye : competitor
+
+:Nigger: $male
+Nigger --> Faye : competitor
+
+:Cotton Eye:  as blind $male
+Fayes - blind : piano player
+
+:Clarence Monteith: as monteith <<mentioned>> <<dead>> $male
+:Grace:  $female
+Grace -- Fayes : girl
+:Dr. Wilde: as drWilde  $male
+Faye <-- drWilde : doctor
+monteith . drWilde
+
+
+:Ethel: $female
+Ethel -- Fayes : girl
+
+:Alice: as fayeAlice $female
+fayeAlice -- Fayes : girl
+
+:Alex: as cook $male
+cook - Fayes : cook
+
+:Oscar Trip: as oscarTrip $male 
+Fayes -- oscarTrip : visitor
+ 
+:Georgia: $female
+Fayes -- Georgia : girl
+
+
+:Aaron: $male
+:Caleb: $male
+
+(twins) <<group>>
+
+twins -- Caleb
+twins -- Aaron
+
+Cathy ---> twins : mother
+
+twins <-- Adam : fathter
+
+
+
+
+
+:Anderson: $male
+
+Una <-- Anderson : husband
+
+
+I <-- Mary : sister
+
+:Mathilde: $female
+
+Olive <--- Mathilde : Danish girl
+
+:William J. Martin: as william $male
+william -> Mollie : husband
+
+
+:Mamie Dempsey: as mamieDempsey $female
+mamieDempsey ---> George : his pretty
+
+:Ernest Steinbeck: as ernest $male
+Olive <--- ernest : husband
+
+
+:Deila: $female
+
+Deila ---> Will : his
+
+:Mr. Lapierre: as lapierre $male
+
+(Abbot House bar) as bar
+
+bar -- lapierre : behind the bar
+
+Adam --- bar : turned into
+
+:Eva: $female
+
+Fayes -- Eva : girl
+Eva --> Adam : met at Kate's
+
+:Ralph: $male
+
+Ralph -- Fayes : house pimp
+
+:Mr Bacon: as mrBacon $male
+:Mrs Bacon: as mrsBacon $female
+
+:Abra: $female
+
+
+Abra --> twins : visited
+mrBacon --> Abra : fater
+mrsBacon --> Abra : mother
+
+:Ms Gulp: as msGulp $female
+msGulp -> twins : teacher
+
+:Joe: as mechanic $male 
+
+mechanic  ---> Will : mechanic
+
+:Finn: $male
+
+Finn -- Fayes : new pimp
+
+:Catrina: $female
+Olive <--- Catrina :new girl
+
+Liza <-- Polly : parrot
+
+(Salinas city) as city <<location>>
+
+salinas -- city
+
+:Clarence Morrison: as morrison $male
+
+city -- morrison : dry goods store
+:Agnes Morrison: as agnes $female
+morrison <-- agnes : wife
+
+:Red Duncan: <<todo>> 
+'Red Duncan - with a phone
+
+:Heiserman: <<todo>> 
+' chief
+:Old Tom Watson: <<todo>> 
+
+:Louis Schneider: <<todo>> 
+
+:Rolf: <<todo>> 
+
+:Dr. Rosen: <<todo>> 
+
+:Rantani: <<todo>> 
+
+:Kilkenny: <<todo>> 
+
+:Joe Valery Joseph Venuta: <<todo>> 
+
+@enduml

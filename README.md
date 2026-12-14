@@ -1,4 +1,4 @@
 
-# Now reading
+# Last book
 
-![now reading](https://www.plantuml.com/plantuml/dpng/ROp93S0W30HRIHh0Z_pI3OS32B0Hs4hxSG5vhMP6shDIx9hmA29ptm3BlovNAHfquufCWYGkyW3ks2vOw5EbRFjiA0OR0dEpam39ukYLy4UvgQD_)
+![now reading](https://www.plantuml.com/plantuml/dpng/ROov4S0W3C1MIGO8Bj9b6nxp761ps5pM3mEaqac5paA-hO17LXto04pxcbGqBxS4fsTI93MUEt33UiD46mgbpIYGjmWuvhed3j2ANXml34Z_rOpLsmS0)
