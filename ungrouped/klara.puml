@@ -1,0 +1,69 @@
+@startuml
+
+!$stylePath = "https://raw.githubusercontent.com/olek3/plantuml-includes/refs/heads/main/iuml"
+!include $stylePath/reading.iuml
+
+skinparam backgroundcolor #191a1c
+
+skinparam packagebordercolor #888
+
+!$pos_int = 40
+!$pos_frac = 0
+!$part = three
+
+legend $pos_int.$pos_frac% (Part $part)
+
+mainframe **characters** Kazuo Ishiguro //**Klara and the Sun**//
+
+
+:Klara: <<narrator>><<protagonist>><<AF>>
+:Josie: $female
+
+Klara --> Josie : Artifical friend
+
+:Mother: <<unnamed>> $female
+
+Josie <-- Mother : mother
+
+:Rosa: <<AF>>
+
+Rosa <--> Klara : were in the store
+
+
+:Rick: $male
+
+Josie <-- Rick : neighbour
+
+:Melania: $female
+
+Mother <-- Melania : housekeeper
+
+(interactive meeting) as meeting <<event>>
+
+Josie - meeting
+
+:Danny: $male
+:Missy: $female
+:Scrub: $male
+:with long arms: as longArms <<unnamed>> $female
+
+meeting -- Danny
+Danny <-- Scrub : friend
+
+longArms -- meeting
+Missy --> longArms : sister
+
+:Sal: <<dead>> $female
+
+:McBain: $male
+
+(barn) <<location>>
+
+barn - Josie : used to go to
+barn -- Rick : used to go with Josie
+
+McBain - barn : owner
+
+Sal --> Josie : sister
+
+@enduml
