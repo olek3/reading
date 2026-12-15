@@ -16,8 +16,8 @@ legend $pos_int.$pos_frac% (Part $part)
 mainframe **characters** Kazuo Ishiguro //**Klara and the Sun**//
 
 
-:Klara: <<narrator>><<protagonist>><<AF>>
-:Josie: $female
+:Klara: <<narrator>><<AF>>
+:Josie: $female_protagonist
 
 Klara --> Josie : Artifical friend
 
