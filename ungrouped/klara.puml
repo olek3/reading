@@ -7,7 +7,7 @@ skinparam backgroundcolor #191a1c
 
 skinparam packagebordercolor #888
 
-!$pos_int = 40
+!$pos_int = 47
 !$pos_frac = 2
 !$part = three
 
@@ -69,5 +69,9 @@ Sal --> Josie : sister
 :Dr Ryan: as drRyan $male
 
 Josie <-- drRyan : doctor
+
+:Mum: <<unnamed>> $female 
+
+Rick <-- Mum : mother 
 
 @enduml
