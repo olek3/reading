@@ -70,7 +70,7 @@ Sal --> Josie : sister
 
 Josie <-- drRyan : doctor
 
-:Mum: <<unnamed>> $female 
+:Miss Helen: as Mum $female 
 
 Rick <-- Mum : mother 
 
