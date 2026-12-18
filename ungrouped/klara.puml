@@ -7,8 +7,8 @@ skinparam backgroundcolor #191a1c
 
 skinparam packagebordercolor #888
 
-!$pos_int = 47
-!$pos_frac = 8
+!$pos_int = 48
+!$pos_frac = 1
 !$part = three
 
 legend $pos_int.$pos_frac% (Part $part)
@@ -16,14 +16,14 @@ legend $pos_int.$pos_frac% (Part $part)
 mainframe **characters** Kazuo Ishiguro //**Klara and the Sun**//
 
 
-:Klara: <<narrator>><<AF>>
-:Josie: $female_protagonist
+:Klara: <<narrator>><<protagonist>><<AF>>
+:Josie: $female
 
 Klara --> Josie : Artifical friend
 
-:Mother: <<unnamed>> $female
+:Chrissie: as Mother $female
 
-Josie <-- Mother : mother
+Josie <-- Mother : Mother 
 
 :Rosa: <<AF>>
 
