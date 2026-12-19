@@ -7,8 +7,8 @@ skinparam backgroundcolor #191a1c
 
 skinparam packagebordercolor #888
 
-!$pos_int = 48
-!$pos_frac = 1
+!$pos_int = 54
+!$pos_frac = 7
 !$part = three
 
 legend $pos_int.$pos_frac% (Part $part)
@@ -73,5 +73,9 @@ Josie <-- drRyan : doctor
 :Miss Helen: as Mum $female 
 
 Rick <-- Mum : Mum 
+
+:Boy AF Rex: as Rex <<AF>>
+
+Rex --> Klara : new model in the store 
 
 @enduml
