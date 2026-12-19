@@ -7,8 +7,8 @@
 
 skinparam packagebordercolor #888
 
-!$pos_int = 63
-!$pos_frac = 3
+!$pos_int = 65
+!$pos_frac = 1
 !$part = Four 
 
 legend $pos_int.$pos_frac% (Part $part)
@@ -78,7 +78,7 @@ Rick <-- Mum : Mum
 
 Rex --> Klara : new model in the store 
 
-:Mr Capaldi: as Capaldi $male 
+:Mr Henry Capaldi: as Capaldi $male 
 Capaldi --> Josie : makes portrait 
 
 :Paul: as Father $male 
