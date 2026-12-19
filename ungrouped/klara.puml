@@ -7,8 +7,8 @@ skinparam backgroundcolor #191a1c
 
 skinparam packagebordercolor #888
 
-!$pos_int = 54
-!$pos_frac = 7
+!$pos_int = 57
+!$pos_frac = 0
 !$part = three
 
 legend $pos_int.$pos_frac% (Part $part)
@@ -77,5 +77,8 @@ Rick <-- Mum : Mum
 :Boy AF Rex: as Rex <<AF>>
 
 Rex --> Klara : new model in the store 
+
+:Mr Capaldi: as Capaldi $male 
+Capaldi --> Josie : makes portrait 
 
 @enduml
