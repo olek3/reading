@@ -8,7 +8,7 @@ skinparam backgroundcolor #191a1c
 skinparam packagebordercolor #888
 
 !$pos_int = 57
-!$pos_frac = 0
+!$pos_frac = 3
 !$part = three
 
 legend $pos_int.$pos_frac% (Part $part)
@@ -21,7 +21,7 @@ mainframe **characters** Kazuo Ishiguro //**Klara and the Sun**//
 
 Klara --> Josie : Artifical friend
 
-:Chrissie: as Mother $female
+:Chrissie (Mrs Arthur): as Mother $female
 
 Josie <-- Mother : Mother 
 
