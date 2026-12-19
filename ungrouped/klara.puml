@@ -3,13 +3,13 @@
 !$stylePath = "https://raw.githubusercontent.com/olek3/plantuml-includes/refs/heads/main/iuml"
 !include $stylePath/reading.iuml
 
-skinparam backgroundcolor #191a1c
+'skinparam backgroundcolor #191a1c
 
 skinparam packagebordercolor #888
 
-!$pos_int = 57
-!$pos_frac = 3
-!$part = three
+!$pos_int = 61
+!$pos_frac = 6
+!$part = Four 
 
 legend $pos_int.$pos_frac% (Part $part)
 
@@ -80,5 +80,9 @@ Rex --> Klara : new model in the store
 
 :Mr Capaldi: as Capaldi $male 
 Capaldi --> Josie : makes portrait 
+
+:Father: <<unnamed>>
+
+Josie <-- Father : Father
 
 @enduml
