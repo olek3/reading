@@ -1,0 +1,27 @@
+@startuml
+
+!$stylePath = "https://raw.githubusercontent.com/olek3/plantuml-includes/refs/heads/main/iuml"
+!include $stylePath/reading.iuml
+
+'skinparam backgroundcolor #191a1c
+skinparam packagebordercolor #888
+
+!$pos_int = 2
+!$pos_frac = 0
+!$chapter = 100
+
+mainframe **characters** Hogfather //by// Terry David John Pratchett
+
+legend $pos_int.$pos_frac%
+
+
+package "Guild of Assasins" as assasins {
+    :Lord Downey: as downey $male
+    :Mister Teatime: as teatime $male
+
+    downey -> assasins : Lord
+}
+
+
+
+@enduml
