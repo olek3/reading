@@ -85,5 +85,8 @@ Capaldi --> Josie : makes portrait
 
 Josie <-- Father : Father
 
-:Vance: <<todo>> 
+:Vance: $male
+
+Vance --> Mum :secret weapon
+
 @enduml
