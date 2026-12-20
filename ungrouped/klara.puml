@@ -9,15 +9,22 @@ skinparam packagebordercolor #888
 
 !$pos_int = 75
 !$pos_frac = 0
-!$part = Four 
+!$part = Four
+
+skinparam actor<<sun>>bordercolor orange
+skinparam actor<<sun>>shadowing false
+skinparam actor<<sun>>backgroundcolor orange
+
+skinparam actor<<AF>>borderstyle dashed
+skinparam arrowfontstyle italic
 
 legend $pos_int.$pos_frac% (Part $part)
 
 mainframe **characters** Kazuo Ishiguro //**Klara and the Sun**//
 
 
-:Klara: <<narrator>><<AF>>
-:Josie: $female_protagonist
+:Klara: <<narrator>><<AF>> $female_protagonist
+:Josie: $female
 
 Klara --> Josie : Artifical friend
 
@@ -25,9 +32,11 @@ Klara --> Josie : Artifical friend
 
 Josie <-- Mother : Mother 
 
-:Rosa: <<AF>>
+:Rosa: <<AF>> $female
 
-Rosa <--> Klara : were in the store
+'Rosa <--> Klara : were in the store
+
+Klara <--> Rosa : were in the store
 
 
 :Rick: $male
@@ -55,7 +64,7 @@ Missy --> longArms : sister
 
 :Sal: <<dead>> $female
 
-:McBain: $male
+:McBain: <<mentioned>> $male
 
 (barn) <<location>>
 
@@ -74,12 +83,12 @@ Josie <-- drRyan : doctor
 
 Rick <-- Mum : Mum 
 
-:Boy AF Rex: as Rex <<AF>>
+:Boy AF Rex: as Rex <<AF>> $male
 
 Rex --> Klara : new model in the store 
 
 :Mr Henry Capaldi: as Capaldi $male 
-Capaldi --> Josie : makes portrait 
+Capaldi --> Josie : ''makes portrait''
 
 :Paul: as Father $male 
 
@@ -88,5 +97,13 @@ Josie <-- Father : Father
 :Vance: $male
 
 Vance --> Mum :secret weapon
+
+Klara -- barn : talked to Sun
+
+:Sun: <<Sun>>
+
+Sun <- Klara : worships
+
+Rosa -- barn : seen by Klara
 
 @enduml
