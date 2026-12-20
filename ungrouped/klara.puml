@@ -106,4 +106,8 @@ Sun <- Klara : worships
 
 Rosa -- barn : seen by Klara
 
+:Cindy: $female 
+
+Cindy --> Klara : waitress 
+
 @enduml
