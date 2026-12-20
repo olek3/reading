@@ -7,8 +7,8 @@
 
 skinparam packagebordercolor #888
 
-!$pos_int = 65
-!$pos_frac = 1
+!$pos_int = 75
+!$pos_frac = 0
 !$part = Four 
 
 legend $pos_int.$pos_frac% (Part $part)
@@ -85,4 +85,5 @@ Capaldi --> Josie : makes portrait
 
 Josie <-- Father : Father
 
+:Vance: <<todo>> 
 @enduml
