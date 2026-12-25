@@ -7,9 +7,9 @@
 
 skinparam packagebordercolor #888
 
-!$pos_int = 81
-!$pos_frac = 6
-!$part = Four
+!$pos_int = 94
+!$pos_frac = 9
+!$part = Six
 
 skinparam actor<<sun>>bordercolor orange
 skinparam actor<<sun>>shadowing false
@@ -109,5 +109,7 @@ Rosa -- barn : seen by Klara
 :Cindy: $female 
 
 Cindy --> Klara : waitress 
+
+:New Housekeeper: <<todo>> 
 
 @enduml
