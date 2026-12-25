@@ -27,6 +27,10 @@ package "Unseen University" as university {
 	:Dean: <<todo>> 
 	:Lecturer in Recent Runes: <<todo>> 
 	
+	:Modo: <<dwarf>> $male 
+	
+	Modo --> university : garfener
+	
 	Dean -> university : Dean
 } 
 
