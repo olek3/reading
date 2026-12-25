@@ -7,8 +7,8 @@
 skinparam packagebordercolor #888
 
 !$pos_int = 2
-!$pos_frac = 0
-!$chapter = 100
+!$pos_frac = 3
+
 
 mainframe **characters** Hogfather //by// Terry David John Pratchett
 
@@ -22,6 +22,12 @@ package "Guild of Assasins" as assasins {
     downey -> assasins : Lord
 }
 
-
+package "Unseen University" as university {
+	:Ridcully: <<todo>> 
+	:Dean: <<todo>> 
+	:Lecturer in Recent Runes: <<todo>> 
+	
+	Dean -> university : Dean
+} 
 
 @enduml
