@@ -7,7 +7,7 @@
 skinparam packagebordercolor #888
 
 !$pos_int = 2
-!$pos_frac = 5
+!$pos_frac = 8
 
 
 mainframe **characters** Hogfather //by// Terry David John Pratchett
@@ -37,5 +37,7 @@ package "Unseen University" as university {
 :Susan Sto-Helit: <<todo>> 
 
 :Mrs Gaiter: <<todo>> 
+
+:Twyla: <<todo>> 
 
 @enduml
