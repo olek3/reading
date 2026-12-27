@@ -18,8 +18,9 @@ legend $pos_int.$pos_frac%
 package "Guild of Assasins" as assasins {
     :Lord Downey: as downey $male
     :Mister Teatime: as teatime $male
-
+:Mr Winvoe: <<todo>> 
     downey -> assasins : Lord
+    
 }
 
 package "Unseen University" as university {
