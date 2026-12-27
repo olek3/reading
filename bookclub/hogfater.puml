@@ -36,8 +36,12 @@ package "Unseen University" as university {
 
 :Susan Sto-Helit: <<todo>> 
 
-:Mrs Gaiter: <<todo>> 
+:Mrs Gaiter: as mrsGaiter <<todo>> 
 
 :Twyla: <<todo>> 
+
+:Sir Geoffrey: as sirGeoffrey $male 
+mrsGaiter <-- sirGeoffrey : guest 
+
 
 @enduml
