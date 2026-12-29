@@ -6,8 +6,8 @@
 'skinparam backgroundcolor #191a1c
 skinparam packagebordercolor #888
 
-!$pos_int = 7
-!$pos_frac = 1
+!$pos_int = 8
+!$pos_frac = 0
 
 
 mainframe **characters** Hogfather //by// Terry David John Pratchett
@@ -48,5 +48,7 @@ mrsGaiter <-- sirGeoffrey : guest
 :Sir George: <<todo>> 
 
 :Gawain: <<todo>> 
+
+:Rachel: <<todo>> 
 
 @enduml
