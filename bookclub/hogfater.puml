@@ -45,6 +45,6 @@ package "Unseen University" as university {
 mrsGaiter <-- sirGeoffrey : guest 
 
 :Carter: <<todo>> 
-
+:Sir George: <<todo>> 
 
 @enduml
