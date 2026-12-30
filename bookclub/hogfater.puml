@@ -7,7 +7,7 @@
 skinparam packagebordercolor #888
 
 !$pos_int = 8
-!$pos_frac = 5
+!$pos_frac = 6
 
 
 mainframe **characters** Hogfather //by// Terry David John Pratchett
@@ -55,5 +55,6 @@ mrsGaiter <-- sirGeoffrey : guest
 :Banjo Lilywhite: <<todo>> 
 :Catseye: <<todo>> 
 :Peachy: <<todo>> 
+:Dave Lilywhite: <<todo>> 
 
 @enduml
