@@ -3,11 +3,11 @@
 !$stylePath = "https://raw.githubusercontent.com/olek3/plantuml-includes/refs/heads/main/iuml"
 !include $stylePath/reading.iuml 
 
-'skinparam backgroundcolor #191a1c
+skinparam backgroundcolor #191a1c
 skinparam packagebordercolor #888
 
-!$pos_int = 8
-!$pos_frac = 6
+!$pos_int = 10
+!$pos_frac = 0
 
 
 mainframe **characters** Hogfather //by// Terry David John Pratchett
@@ -55,6 +55,12 @@ mrsGaiter <-- sirGeoffrey : guest
 :Banjo Lilywhite: <<todo>> 
 :Catseye: <<todo>> 
 :Peachy: <<todo>> 
-:Dave Lilywhite: <<todo>> 
+:Dave Lilywhite: <<todo>>
+
+:Sideney: <<todo>>
+
+:Chrysoprase: <<todo>>
+
+:Mr Brown: as mrBrown <<todo>> $male
 
 @enduml
